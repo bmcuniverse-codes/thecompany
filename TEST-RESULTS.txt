@@ -1,0 +1,65 @@
+
+> bmc-pinnacle-tech@2.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: public routes and metadata, hidden entries, and 404
+ok 1 - public routes and metadata, hidden entries, and 404
+  ---
+  duration_ms: 34.674815
+  type: 'test'
+  ...
+# Subtest: admin login and access controls
+ok 2 - admin login and access controls
+  ---
+  duration_ms: 6.72226
+  type: 'test'
+  ...
+# Subtest: draft creation, editing, preview, publish, and revision restoration
+ok 3 - draft creation, editing, preview, publish, and revision restoration
+  ---
+  duration_ms: 52.969189
+  type: 'test'
+  ...
+# Subtest: enquiry validation, CRM status, notes, CSV
+ok 4 - enquiry validation, CRM status, notes, CSV
+  ---
+  duration_ms: 35.477798
+  type: 'test'
+  ...
+# Subtest: permissions, settings and media upload
+ok 5 - permissions, settings and media upload
+  ---
+  duration_ms: 27.336531
+  type: 'test'
+  ...
+# Subtest: all admin screens render
+ok 6 - all admin screens render
+  ---
+  duration_ms: 54.854941
+  type: 'test'
+  ...
+# Subtest: v2 public design and portfolio routing
+ok 7 - v2 public design and portfolio routing
+  ---
+  duration_ms: 11.145877
+  type: 'test'
+  ...
+# Subtest: v2 team social links and service icons are persisted through Studio
+ok 8 - v2 team social links and service icons are persisted through Studio
+  ---
+  duration_ms: 14.113599
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 321.462609
+
+Browser check: Chromium navigation attempted, blocked by environment (ERR_BLOCKED_BY_ADMINISTRATOR). No browser visual pass claimed.
+Production Next.js install/build and live Supabase/Vercel not verified.
